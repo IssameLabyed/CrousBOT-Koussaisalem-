@@ -1,0 +1,19 @@
+version: "3.8"
+
+services:
+  crous-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: crous-telegram-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./schools.json:/app/crous_bot/schools.json
+      - ./data:/app/crous_bot/data
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

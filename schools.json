@@ -1,0 +1,17 @@
+[
+  {
+    "id": "42_paris",
+    "name": "42 Paris",
+    "address": "96 Boulevard Bessières, 75017 Paris",
+    "lat": 48.8967,
+    "lon": 2.3184,
+    "max_distance_km": 60.0,
+    "max_transit_minutes": 180,
+    "direct_metro_lines": [
+      "14",
+      "13",
+      "C",
+      "T3b"
+    ]
+  }
+]

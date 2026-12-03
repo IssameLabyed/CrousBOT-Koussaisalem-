@@ -1,0 +1,22 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# SQLite databases & runtime artifacts
+*.db
+*.db-wal
+*.db-shm
+crous_bot.db/
+data/*.db*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+*.bak
